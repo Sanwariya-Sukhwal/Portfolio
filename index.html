@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanwariya Lal Sukhwal - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">Portfolio</div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links" id="nav-links">
+            <!-- Mode Toggle Button -->
+            <button id="mode-toggle">🌙</button>
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="text-content">
+                <h1>Hello, It's Me <span>Sanwariya Lal Sukhwal</span></h1>
+                <!-- <h2>And I'm a <span>Java Full Stack Developer</span></h2> -->
+                 <h2>And <span id="typing-text"></span></h2>
+                <p>Seeking a position where I can launch my career, enhance my skill set, and contribute to the growth
+                    of the organization through dedication and continuous learning.</p>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/sanwariya02" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Sanwariya-Sukhwal" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:sanwariyasukhwals@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+                <a href="#about" class="btn">More About Me</a>
+            </div>
+            <div class="image-content">
+                <!-- Placeholder for profile image; replace src with your image URL -->
+                <img src="./image/myPhoto.jpg" alt="Sanwariya Lal Sukhwal">
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <div class="text-content">
+                <p>
+                I am a passionate <strong>Java Full Stack Developer</strong> with hands-on experience in building 
+                scalable web applications using <strong>Java, Spring Boot, Spring MVC, Hibernate, and SQL Databases</strong>. 
+                I enjoy solving complex problems and transforming ideas into efficient, user-friendly solutions.  
+
+                During my journey, I have developed projects like a <strong>To-Do Task Manager</strong> and 
+                an <strong>Event Management System</strong>, where I designed REST APIs, integrated Spring Security 
+                for secure authentication, and optimized database queries for performance.  
+
+                I am eager to contribute my skills in <strong>Java development, frontend technologies 
+                (HTML, CSS, JavaScript)</strong>, and database management 
+                (<strong>MySQL, Oracle, PostgreSQL</strong>) to create impactful solutions.  
+                My goal is to continuously learn, grow, and deliver value to organizations through 
+                dedication and innovation.
+                </p>
+
+                <a href="Sanwariya_Sukhwal.pdf" download class="btn">Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="education-container">
+            <div class="education-item">
+                <h3>Master of Computer Application</h3>
+                <p>Mohanlal Sukhadia University, Udaipur</p>
+                <p>2022 - 2024</p>
+            </div>
+            <div class="education-item">
+                <h3>B.Sc Maths</h3>
+                <p>Mohanlal Sukhadia University, Udaipur</p>
+                <p>2019 - 2022</p>
+            </div>
+            <div class="education-item">
+               <h3>Java Full Stack Training</h3>
+               <p>Jspider, Bengaluru</p>
+               <p>2025 - present</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <i class="fab fa-java"></i>
+                <p>Java</p>
+            </div>
+            <div class="skill-item">
+                <i class="fab fa-js"></i>
+                <p>JavaScript</p>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-database"></i>
+                <p>SQL</p>
+            </div>
+            <div class="skill-item">
+                <i class="fab fa-html5"></i>
+                <p>HTML</p>
+            </div>
+            <div class="skill-item">
+                <i class="fab fa-css3-alt"></i>
+                <p>CSS</p>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-leaf"></i>
+                <p>Spring Boot</p>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-project-diagram"></i>
+                <p>Spring MVC</p>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-cogs"></i>
+                <p>Hibernate</p>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-database"></i>
+                <p>Oracle</p>
+            </div>
+            <div class="skill-item">
+                <i class="fas fa-tools"></i>
+                <p>Postman</p>
+            </div>
+            <div class="skill-item">
+                <i class="fab fa-git-alt"></i>
+                <p>Git</p>
+            </div>
+            <div class="skill-item">
+                <i class="fab fa-github"></i>
+                <p>GitHub</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="card-icon"><i class="fas fa-tasks"></i></div>
+                <h3><a href="https://github.com/Sanwariya-Sukhwal" target="_blank">Todo Task Manager</a></h3>
+                <p>Implemented REST APIs with Spring Boot, integrated Spring Security for authentication, and used DTOs for data efficiency.</p>
+            </div>
+            <div class="project-card">
+                <div class="card-icon"><i class="fas fa-calendar-check"></i></div>
+                <h3><a href="https://github.com/Sanwariya-Sukhwal" target="_blank">Event Management System</a></h3>
+                <p>A comprehensive event management app using Spring Boot, MySQL and frontend integration for event creation and registrations.</p>
+            </div>
+            <div class="project-card">
+                <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                <!-- <div class="card-icon"><i class="fas fa-utensils"></i></div> -->
+                <h3><a href="https://easylearn85.netlify.app/" target="_blank">EasyLearn Website</a></h3>
+                <p>EasyLearn offers free coding courses for everyone. Learn programming step-by-step with simple lessons and interactive challenges. Start coding today without any cost!</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-content">
+            <div class="text-content">
+                <h3>Let's Work Together</h3>
+                <p>
+                    I'm a <strong>Java Full Stack Developer</strong> skilled in building scalable web applications 
+                    with <strong>Java, Spring Boot, and SQL databases</strong>. I enjoy solving problems, creating secure APIs, 
+                    and delivering clean, responsive designs. Let’s connect to build impactful solutions together!
+                </p>
+                <p><i class="fas fa-envelope"></i> sanwariyasukhwals@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +91 8824833861</p>
+                <div class="social-icons">
+                    <a href="https://github.com/Sanwariya-Sukhwal"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://x.com/SanwariyaS82509?s=09"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.linkedin.com/in/sanwariya02"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Enter Your Name">
+                <input type="email" placeholder="Enter Your Email">
+                <input type="text" placeholder="Enter Your Subject">
+                <textarea placeholder="Enter Your Message"></textarea>
+                <button type="submit" class="btn">Submit</button>
+            </form>
+        </div>
+    </section> -->
+
+    <!-- ================== Contact Section ================== -->
+    <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-content">
+
+        <div class="text-content">
+        <h3>Let's Work Together</h3>
+        <p>
+            I'm a <strong>Java Full Stack Developer</strong> skilled in building scalable web applications 
+            with <strong>Java, Spring Boot, and SQL databases</strong>. I enjoy solving problems, creating secure APIs, 
+            and delivering clean, responsive designs. Let’s connect to build impactful solutions together!
+        </p>
+        <p><i class="fas fa-envelope"></i> sanwariyasukhwals@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +91 8824833861</p>
+        <div class="social-icons">
+            <a href="https://github.com/Sanwariya-Sukhwal"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://x.com/SanwariyaS82509?s=09"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/sanwariya02"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        </div>
+
+        <!-- ✅ Formspree Contact Form -->
+        <form action="https://formspree.io/f/meorpkvr" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Enter Your Name" required>
+        <input type="email" name="email" placeholder="Enter Your Email" required>
+        <input type="text" name="subject" placeholder="Enter Your Subject" required>
+        <textarea name="message" placeholder="Enter Your Message" required></textarea>
+
+        <button type="submit" class="btn">Submit</button>
+        <p id="form-status" class="status-message"></p>
+        </form>
+
+    </div>
+    </section>
+
+
+    <footer>
+        <div class="footer-content">
+            <h3>SANWARIYA LAL SUKHWAL</h3>
+            <p><i class="fas fa-phone"></i> +91 8824833861</p>
+            <p><i class="fas fa-envelope"></i> <a
+                    href="mailto:sanwariyasukhwals@gmail.com">sanwariyasukhwals@gmail.com</a></p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/sanwariya02" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/Sanwariya-Sukhwal" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+            <p>&copy; 2025 Sanwariya Lal Sukhwal</p>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
